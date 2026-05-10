@@ -10,9 +10,6 @@ export const source = loader(
     {
         docs: docs.toFumadocsSource(),
         openapi: await openapiSource(openapi, {
-            meta: {
-                folderStyle: 'separator'
-            },
             groupBy: 'tag'
         }),
     }, {
