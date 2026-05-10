@@ -1,6 +1,8 @@
-import { createOpenAPI } from 'fumadocs-openapi/server';
+import {createOpenAPI} from 'fumadocs-openapi/server';
 
 export const openapi = createOpenAPI({
     // the OpenAPI schema, you can also give it an external URL.
-    input: ['./openapi.yaml'],
+    input: [
+        process.env.OPENAPI_URL || './openapi.yaml'
+    ],
 });
